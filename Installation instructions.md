@@ -9,3 +9,6 @@ npm install -D tailwindcss@^3.4.17 prettier-plugin-tailwindcss@^0.5.11
 
 # Moti (animaciones)
 npm install moti
+
+# uuid (para IDs de sesiones / días)
+npm install uuid
