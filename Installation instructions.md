@@ -6,3 +6,6 @@ npx expo install @react-native-async-storage/async-storage
 npm install nativewind
 
 npm install -D tailwindcss@^3.4.17 prettier-plugin-tailwindcss@^0.5.11
+
+# Moti (animaciones)
+npm install moti
