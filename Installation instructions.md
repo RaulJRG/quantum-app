@@ -1,3 +1,6 @@
+# Para errores de instalación
+npm cache clean --force
+
 # AsyncStorage (persistencia local)
 npx expo install @react-native-async-storage/async-storage
 
@@ -12,3 +15,6 @@ npm install moti
 
 # uuid (para IDs de sesiones / días)
 npm install uuid
+
+# Fix de compatibilidad Expo Router + framer-motion + Metro + tslib
+npm install tslib@^2.6.2
