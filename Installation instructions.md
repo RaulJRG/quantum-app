@@ -18,3 +18,6 @@ npm install uuid
 
 # Fix de compatibilidad Expo Router + framer-motion + Metro + tslib
 npm install tslib@^2.6.2
+
+# Gráficos SVG
+npx expo install react-native-svg
