@@ -21,3 +21,6 @@ npm install tslib@^2.6.2
 
 # Gráficos SVG
 npx expo install react-native-svg
+
+# Degradados lineales
+npx expo install expo-linear-gradient
